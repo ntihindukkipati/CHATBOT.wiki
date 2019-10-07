@@ -1,6 +1,6 @@
-Welcome to the CHATBOT wiki!
+Welcome to the CHATBOT wiki!<br>
 AI BASED CHATBOT SURVEY
-
+![CHAT main](https://user-images.githubusercontent.com/54405951/66356295-1a45e100-e930-11e9-84ee-a79ffb36c2f2.jpg)
 
  
 Contributed by:
@@ -32,63 +32,66 @@ Design:
 •	Bootstrap
 2.	Created few components such as g-dashboard, l-dashboard, prof-dashboard, login, registration, questions, app to implement all the functionalities.
  
-
+![1](https://user-images.githubusercontent.com/54405951/66356270-1023e280-e930-11e9-89b6-ca7052bed95a.png)
 3.	We have implemented ChatBot.
- 
+ ![2](https://user-images.githubusercontent.com/54405951/66356273-11eda600-e930-11e9-9614-1b3fc9be17cf.png)
 
 4.	Registration page. First any user has to get registered to create an account.
  
-
+![3](https://user-images.githubusercontent.com/54405951/66356297-1a45e100-e930-11e9-9ae3-f39888e8f287.png)
 5.	After filling all the mandatory fields.
- 
+ ![4](https://user-images.githubusercontent.com/54405951/66356298-1a45e100-e930-11e9-9a3d-742240a15bb6.png)
 
 6.	If all the fields are correct, account will be created and will be redirected to login page.
- 
+ ![5](https://user-images.githubusercontent.com/54405951/66356299-1a45e100-e930-11e9-9599-3e6ee587eeaa.png)
+
 
 7.	After giving the created account credentials it will redirect to the dashboard page. Currently we are logging in to the global admin account.
- 
+ ![6](https://user-images.githubusercontent.com/54405951/66356300-1a45e100-e930-11e9-872c-154692179a0b.png)
 
 8.	The following is the global admin dashboard page.
- 
+ ![7](https://user-images.githubusercontent.com/54405951/66356301-1a45e100-e930-11e9-9661-a779c42f7cc7.png)
 
 9.	Global admin has the right to add, edit or delete the organizations. 
- 
+ ![8](https://user-images.githubusercontent.com/54405951/66356278-1914b400-e930-11e9-8a80-96871319a211.png)
 
 10.	After clicking on add organizations, below division get loaded with text fields to fill. After filling all the details and click on add, the details will get added showing an alert message that the details of organization got added.
-  
+  ![9](https://user-images.githubusercontent.com/54405951/66356279-1914b400-e930-11e9-9515-3893f7e657a3.png)
 11.	After clicking on edit organizations, a drop down gets displayed. You can select an organization from the drop down and click on edit.
-  
+  ![10](https://user-images.githubusercontent.com/54405951/66356280-1914b400-e930-11e9-82bd-9ebdb3e7ae20.png)
 12.	After clicking on edit page, all the values would get populated in the below displayed division. We can modify the details and click on save button.
- 
+ ![11](https://user-images.githubusercontent.com/54405951/66356281-1914b400-e930-11e9-8895-cd11c0ff772e.png)
 13.	Delete Organization. If the admin wants to delete the organization, he can select the organization he wants to delete from the dropdown and click on delete button.
- 
+ ![12](https://user-images.githubusercontent.com/54405951/66356282-19ad4a80-e930-11e9-948a-0f7cb0bdabfc.png)
 14.	After clicking on delete, the organization gets deleted and an alert box gets displayed saying that the organization is deleted successfully. 
  
-
+![13](https://user-images.githubusercontent.com/54405951/66356283-19ad4a80-e930-11e9-8f0d-4574fb98a567.png)
 15.	Now login with the organization admin credentials. 
+![14](https://user-images.githubusercontent.com/54405951/66356285-19ad4a80-e930-11e9-89d6-432a31608e5f.png)
  
 16.	The organization admin has the privilege to add, edit or delete professors and add, edit or delete questions. On clicking add professors, the division gets displayed where we can add the professor.
- 
+ ![15](https://user-images.githubusercontent.com/54405951/66356286-19ad4a80-e930-11e9-88a2-88ae188eea45.png)
 
 17.	We can edit the professor details by clicking on edit professor. 
- 
+ ![16](https://user-images.githubusercontent.com/54405951/66356287-19ad4a80-e930-11e9-82ec-8ce3765a336b.png)
 18.	After selecting the professor name from the dropdown and clicking on edit, all the professor details gets populated, we can edit the details and click on save button where all the updated details gets reflected.
- 
+ ![17](https://user-images.githubusercontent.com/54405951/66356288-19ad4a80-e930-11e9-95d0-8c22d62e6d9f.png)
 19.	To delete the professor details, click on delete professors. Select the professor name from the dropdown and click on delete. The selected professor details gets deleted.
- 
+ ![18](https://user-images.githubusercontent.com/54405951/66356289-19ad4a80-e930-11e9-8310-9ae9940347c9.png)
 20.	The way in which the professor details got added, edited and deleted, questions also can be added, edited and deleted by the organization admin.
- 
+ ![19](https://user-images.githubusercontent.com/54405951/66356290-19ad4a80-e930-11e9-9f36-b7348f941b29.png)
  
  
 
 21.	By logging in with the professor credentials, the professor dashboard gets displayed.
- 
+ ![20](https://user-images.githubusercontent.com/54405951/66356291-19ad4a80-e930-11e9-88bf-06ff826127ec.png)
 22.	Below is the dashboard of the professor, where he can select the question set, role, duration, evaluation object, course name, student email addresses and on click of add button an email is to sent to all the mentioned addresses(which is the future implementation.)
- 
+ ![21](https://user-images.githubusercontent.com/54405951/66356292-1a45e100-e930-11e9-8da0-57881de8ea65.png)
 23.	To select the question set, click on the Question Sets button. A pop up dialog box gets displayed, where you can select the question set which is to be sent through the emails to the students for feedback.
- 
+ ![22](https://user-images.githubusercontent.com/54405951/66356293-1a45e100-e930-11e9-9f22-ce3c3896e385.png)
 24.	On clicking on the survey link received by the students (which will be implemented in future), the below shown chat bot gets displayed. The chat bot asks the questions in an interactive way, 
-
+![23](https://user-images.githubusercontent.com/54405951/66356294-1a45e100-e930-11e9-89d1-723a8f54d30d.png)
  
 25.	the students need to answer the survey question which would be recorded for sentimental analysis (future implementation.)
+
 
