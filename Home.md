@@ -1,5 +1,5 @@
 Welcome to the CHATBOT wiki!<br>
-AI BASED CHATBOT SURVEY
+AI BASED CHATBOT SURVEY<br>
 ![CHAT main](https://user-images.githubusercontent.com/54405951/66356295-1a45e100-e930-11e9-84ee-a79ffb36c2f2.jpg)
 
  
@@ -91,7 +91,7 @@ Design:
  ![22](https://user-images.githubusercontent.com/54405951/66356293-1a45e100-e930-11e9-9f22-ce3c3896e385.png)
 24.	On clicking on the survey link received by the students (which will be implemented in future), the below shown chat bot gets displayed. The chat bot asks the questions in an interactive way, 
 ![23](https://user-images.githubusercontent.com/54405951/66356294-1a45e100-e930-11e9-89d1-723a8f54d30d.png)
- 
+ ![ChatBotUI 3](https://user-images.githubusercontent.com/54405951/66356831-2468df00-e932-11e9-94ce-0db49fc938af.png)
 25.	the students need to answer the survey question which would be recorded for sentimental analysis (future implementation.)
 
 
