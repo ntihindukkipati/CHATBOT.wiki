@@ -1,8 +1,8 @@
 **Contribution**<br>
 Dukkipati, Sri Sai Nithin Chowdary (ChatBot implementation,Video)<br>
 Kolluri, Nikhitha (UI pages, video, Documentation)<br>
-Peddakam, Dileep Reddy (UI pages, Documentation)<br>
-AI BASED CHATBOT SURVEY<br>
+Peddakam, Dileep Reddy (UI pages, Documentation)<br><br><br>
+**AI BASED CHATBOT SURVEY**<br>
 ![CHAT main](https://user-images.githubusercontent.com/54405951/66356295-1a45e100-e930-11e9-84ee-a79ffb36c2f2.jpg)
 
  
