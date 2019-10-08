@@ -94,36 +94,38 @@ Design:
  ![ChatBotUI 3](https://user-images.githubusercontent.com/54405951/66356831-2468df00-e932-11e9-94ce-0db49fc938af.png)
 25.	the students need to answer the survey question which would be recorded for sentimental analysis (future implementation.)
 Class Diagram
- 
+ ![Screenshot (189)](https://user-images.githubusercontent.com/54405951/66371305-70367b00-e968-11e9-818d-4255c1d41df6.png)
 
 Sequence Diagram
  
-
+![Screenshot (195)](https://user-images.githubusercontent.com/54405951/66371313-74629880-e968-11e9-933f-399b7468d7f0.png)
 
 UseCase Diagram
  
-
+![Screenshot (193)](https://user-images.githubusercontent.com/54405951/66371341-7f1d2d80-e968-11e9-9b06-5eda4937292b.png)
 •	User Stories:
  
-
+![userStories](https://user-images.githubusercontent.com/54405951/66371219-41200980-e968-11e9-92e9-b7997d924ea1.PNG)
 •	Unit Testing:
 Test cases:
  
-
+![testcases](https://user-images.githubusercontent.com/54405951/66371238-4c733500-e968-11e9-8118-b5cb8470e3b2.PNG)
 •	Wireframes
 o	Login Wireframe
- 
+ ![w1](https://user-images.githubusercontent.com/54405951/66371241-4c733500-e968-11e9-8bde-db83f758f84a.PNG)
 o	Registration Wireframe
- 
-o	Global Admin Dashboard
- 
-o	Organization Admin Dashboard
- 
-o	Professor Dashboard
- 
-ZenHub Screenshots:
- 
+ ![w2](https://user-images.githubusercontent.com/54405951/66371243-4d0bcb80-e968-11e9-8ba2-7c89d89cfd1c.PNG)
 
+o	Global Admin Dashboard
+ ![w3](https://user-images.githubusercontent.com/54405951/66371242-4d0bcb80-e968-11e9-956b-9ad5ca86ec57.PNG)
+o	Organization Admin Dashboard
+ ![w4](https://user-images.githubusercontent.com/54405951/66371234-4bda9e80-e968-11e9-8fbe-ba411df25b88.PNG)
+o	Professor Dashboard
+ ![w5](https://user-images.githubusercontent.com/54405951/66371236-4c733500-e968-11e9-9ccb-b5c20b1ff422.PNG)
+ZenHub Screenshots:
+![z1](https://user-images.githubusercontent.com/54405951/66371237-4c733500-e968-11e9-8181-f38d9fd8de87.png)
+ ![Z2](https://user-images.githubusercontent.com/54405951/66371235-4c733500-e968-11e9-9e63-850af37c5e6d.png)
+![z3](https://user-images.githubusercontent.com/54405951/66371244-4d0bcb80-e968-11e9-8330-b35f88c33116.png)
  
 
  
