@@ -93,5 +93,49 @@ Design:
 ![23](https://user-images.githubusercontent.com/54405951/66356294-1a45e100-e930-11e9-89d1-723a8f54d30d.png)
  ![ChatBotUI 3](https://user-images.githubusercontent.com/54405951/66356831-2468df00-e932-11e9-94ce-0db49fc938af.png)
 25.	the students need to answer the survey question which would be recorded for sentimental analysis (future implementation.)
+Class Diagram
+ 
+
+Sequence Diagram
+ 
+
+
+UseCase Diagram
+ 
+
+•	User Stories:
+ 
+
+•	Unit Testing:
+Test cases:
+ 
+
+•	Wireframes
+o	Login Wireframe
+ 
+o	Registration Wireframe
+ 
+o	Global Admin Dashboard
+ 
+o	Organization Admin Dashboard
+ 
+o	Professor Dashboard
+ 
+ZenHub Screenshots:
+ 
+
+ 
+
+ 
+Increment 1 video link
+https://drive.google.com/open?id=1m6AcQS5RObVTklU2FSmw-Jc1VCzk0BmZ
+
+Increment 1 githubLink
+https://github.com/ntihindukkipati/CHATBOT-ADMIN.git;
+https://github.com/ntihindukkipati/CHATBOT.git;
+
+Increment 1 wiki-Link
+https://github.com/ntihindukkipati/CHATBOT-ADMIN.wiki.git;
+https://github.com/ntihindukkipati/CHATBOT.wiki.git
 
 
